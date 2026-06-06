@@ -4,7 +4,7 @@
     "name": "VS Theme",
     "main": "main.js",
     "version": "1.0.0",
-    "readme": "readme.md",
+    "readme": "README.md",
     "icon": "icon.png",
     "files": [],
     "price": 0,
