@@ -1,0 +1,23 @@
+{
+    "name": "VS Theme",
+    "version": "1.0.0",
+    "description": "VS Code inspired dark theme for Acode.",
+    "main": "main.js",
+    "author": "mayank-tech-official",
+    "keywords": ["acode", "plugin", "theme", "vscode", "syntax-highlighting"],
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/mayank-tech-official/vs-theme.git"
+    },
+    "bugs": {
+        "url": "https://github.com/mayank-tech-official/vs-theme/issues"
+    },
+    "homepage": {
+        "url": "https://github.com/mayank-tech-official/vs-theme#readme"
+    },
+    "scripts": {
+        "build": "echo \"No build step required\"",
+        "build-release": "echo \"Ready for release\""
+    }
+}
