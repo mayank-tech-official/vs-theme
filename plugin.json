@@ -1,0 +1,18 @@
+{
+    "$schema": "https://acode.app/schema/plugin/v1.0.0.json",
+    "id": "acode.plugin.vs-theme",
+    "name": "VS Theme",
+    "main": "main.js",
+    "version": "1.0.0",
+    "readme": "readme.md",
+    "icon": "icon.png",
+    "files": [],
+    "price": 0,
+    "description": "VS Code inspired dark theme for Acode.",
+    "minVersionCode": 967,
+    "keywords": ["acode", "plugin", "theme", "vscode", "syntax-highlighting"],
+    "author": {
+        "name": "Mayank Sinha",
+        "github": "mayank-tech-official"
+    }
+}
